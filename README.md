@@ -96,6 +96,22 @@ El ejecutable se genera en la carpeta `dist`.
 - Requiere Microsoft Word instalado para realizar la conversión.
 - El procesamiento de carpetas no incluye subcarpetas.
 
+
+## 📥 Descargar aplicación
+
+Descarga la versión ejecutable para Windows desde:
+
+[Descargar DocToPDF](../../releases/latest)
+
+La aplicación permite convertir documentos DOCX a PDF sin necesidad de ejecutar manualmente el código fuente.
+
+**Requisitos:**
+- Windows.
+- Microsoft Word instalado.
+
+**Nota:** La aplicación ha sido empaquetada con PyInstaller y probada en un equipo Windows diferente al de desarrollo.
+
+
 ## Autor
 
 **Oscar Cárdenas**
