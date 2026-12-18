@@ -43,7 +43,7 @@ Aplicación de escritorio para convertir documentos de Microsoft Word (`.docx`) 
 
 ## Uso
 
-Inicia la aplicacion con:
+Inicia la aplicación con:
 
 ```powershell
 python ConversorDocToPdf.py
@@ -53,7 +53,7 @@ En la ventana, elige un archivo `.docx` o una carpeta con documentos y pulsa **C
 
 ## Crear un ejecutable en Windows
 
-El proyecto incluye una especificacion de PyInstaller. Para generar el ejecutable:
+El proyecto incluye una especificación de PyInstaller. Para generar el ejecutable:
 
 ```powershell
 python -m pip install pyinstaller
@@ -64,7 +64,7 @@ El resultado se genera en `dist/ConversorDocToPdf.exe`. Microsoft Word también 
 
 ## Archivos del proyecto
 
-- `ConversorDocToPdf.py`: interfaz grafica y logica de conversion.
+- `ConversorDocToPdf.py`: interfaz gráfica y lógica de conversión.
 - `ConversorDocToPdf.spec`: configuracion para crear el ejecutable con PyInstaller.
 - `requirements.txt`: dependencias de Python.
 
