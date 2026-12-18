@@ -1,27 +1,38 @@
 # DocToPDF
 
-Aplicacion de escritorio para convertir documentos de Microsoft Word (`.docx`) a PDF. Puedes seleccionar un documento o una carpeta; al convertir una carpeta, se procesan los archivos `.docx` que contiene directamente, ordenados por nombre.
+Aplicación de escritorio para convertir documentos de Microsoft Word (`.docx`) a PDF. Puedes seleccionar un documento o una carpeta; al convertir una carpeta, se procesan los archivos `.docx` que contiene directamente, ordenados por nombre.
 
 ## Requisitos
 
-- Windows o macOS.
+- Windows o macOS con Microsoft Word instalado.
 - Python 3.8 o posterior.
-- Microsoft Word instalado. `docx2pdf` automatiza Word y no convierte documentos sin esta aplicacion.
+- `docx2pdf` automatiza Word y no puede convertir documentos si Microsoft Word no está instalado.
 
-## Instalacion
+## Instalación
 
 1. Clona el repositorio y entra en su carpeta:
 
    ```powershell
-   git clone https://github.com/<usuario>/DocToPDF.git
+   git clone https://github.com/OsCardenas7/DocToPDF.git
    cd DocToPDF
    ```
 
-2. (Opcional, recomendado) Crea y activa un entorno virtual:
+2. (Recomendado) Crea un entorno virtual:
 
    ```powershell
    python -m venv .venv
+   ```
+
+   Actívalo en Windows PowerShell:
+
+   ```powershell
    .\.venv\Scripts\Activate.ps1
+   ```
+
+   En macOS, actívalo con:
+
+   ```bash
+   source .venv/bin/activate
    ```
 
 3. Instala las dependencias:
@@ -49,7 +60,7 @@ python -m pip install pyinstaller
 pyinstaller ConversorDocToPdf.spec
 ```
 
-El resultado se genera en `dist/ConversorDocToPdf.exe`. Microsoft Word debe estar instalado tambien en el equipo donde se ejecute el programa.
+El resultado se genera en `dist/ConversorDocToPdf.exe`. Microsoft Word también debe estar instalado en el equipo donde se ejecute el programa.
 
 ## Archivos del proyecto
 
@@ -60,5 +71,5 @@ El resultado se genera en `dist/ConversorDocToPdf.exe`. Microsoft Word debe esta
 ## Limitaciones
 
 - Solo se admiten archivos `.docx`; los documentos antiguos `.doc` no son compatibles.
-- La conversion depende de Microsoft Word y de la automatizacion de Office disponible en el equipo.
-- La seleccion de carpeta no busca documentos en subcarpetas.
+- La conversión depende de Microsoft Word y de la automatización de Office disponible en el equipo.
+- La selección de carpeta no busca documentos en subcarpetas.
