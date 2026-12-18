@@ -1,75 +1,110 @@
 # DocToPDF
 
-Aplicación de escritorio para convertir documentos de Microsoft Word (`.docx`) a PDF. Puedes seleccionar un documento o una carpeta; al convertir una carpeta, se procesan los archivos `.docx` que contiene directamente, ordenados por nombre.
+Aplicación de escritorio desarrollada en Python para convertir documentos de Microsoft Word (`.docx`) a formato PDF mediante una interfaz gráfica sencilla e intuitiva.
+
+Permite convertir documentos individualmente o procesar varios archivos seleccionando una carpeta, mostrando el progreso de cada conversión.
+
+## Características principales
+
+- Conversión de documentos DOCX a PDF.
+- Selección individual de documentos.
+- Procesamiento por lotes mediante selección de carpetas.
+- Barra de progreso en tiempo real.
+- Visualización del archivo que se está procesando.
+- Validación de formatos y rutas.
+- Gestión de errores y notificaciones al usuario.
+- Generación de ejecutable para Windows mediante PyInstaller.
+
+## Tecnologías utilizadas
+
+- **Python:** lenguaje principal.
+- **Tkinter / ttk:** desarrollo de la interfaz gráfica.
+- **docx2pdf:** conversión de documentos.
+- **Threading y Queue:** procesamiento en segundo plano y comunicación de resultados.
+- **Pathlib:** gestión de rutas y archivos.
+- **PyInstaller:** generación del ejecutable.
 
 ## Requisitos
 
-- Windows o macOS con Microsoft Word instalado.
 - Python 3.8 o posterior.
-- `docx2pdf` automatiza Word y no puede convertir documentos si Microsoft Word no está instalado.
+- Microsoft Word instalado.
+- Sistema operativo Windows o macOS.
+- Dependencias indicadas en `requirements.txt`.
+
+**Nota:** La conversión depende de Microsoft Word y de la automatización de Office disponible en el equipo.
 
 ## Instalación
 
-1. Clona el repositorio y entra en su carpeta:
+Clona el repositorio:
 
-   ```powershell
-   git clone https://github.com/OsCardenas7/DocToPDF.git
-   cd DocToPDF
-   ```
+```bash
+git clone https://github.com/OsCardenas7/DocToPDF.git
+cd DocToPDF
+```
 
-2. (Recomendado) Crea un entorno virtual:
+Crea un entorno virtual:
 
-   ```powershell
-   python -m venv .venv
-   ```
+```bash
+python -m venv .venv
+```
 
-   Actívalo en Windows PowerShell:
-
-   ```powershell
-   .\.venv\Scripts\Activate.ps1
-   ```
-
-   En macOS, actívalo con:
-
-   ```bash
-   source .venv/bin/activate
-   ```
-
-3. Instala las dependencias:
-
-   ```powershell
-   python -m pip install -r requirements.txt
-   ```
-
-## Uso
-
-Inicia la aplicación con:
+Actívalo en Windows:
 
 ```powershell
+.\.venv\Scripts\Activate.ps1
+```
+
+Instala las dependencias:
+
+```bash
+python -m pip install -r requirements.txt
+```
+
+## Ejecución
+
+Inicia la aplicación:
+
+```bash
 python ConversorDocToPdf.py
 ```
 
-En la ventana, elige un archivo `.docx` o una carpeta con documentos y pulsa **Convertir a PDF**. Los PDF se guardan junto a los documentos de origen.
+Selecciona un documento DOCX o una carpeta que contenga documentos DOCX y pulsa **Convertir a PDF**.
 
-## Crear un ejecutable en Windows
+Los archivos PDF generados se guardan junto a sus documentos originales.
 
-El proyecto incluye una especificación de PyInstaller. Para generar el ejecutable:
+## Generar ejecutable
 
-```powershell
+El proyecto incluye una configuración de PyInstaller.
+
+Instala PyInstaller:
+
+```bash
 python -m pip install pyinstaller
+```
+
+Genera el ejecutable:
+
+```bash
 pyinstaller ConversorDocToPdf.spec
 ```
 
-El resultado se genera en `dist/ConversorDocToPdf.exe`. Microsoft Word también debe estar instalado en el equipo donde se ejecute el programa.
-
-## Archivos del proyecto
-
-- `ConversorDocToPdf.py`: interfaz gráfica y lógica de conversión.
-- `ConversorDocToPdf.spec`: configuracion para crear el ejecutable con PyInstaller.
-- `requirements.txt`: dependencias de Python.
+El ejecutable se genera en la carpeta `dist`.
 
 ## Limitaciones
 
-- Solo se admiten archivos `.docx`; los documentos antiguos `.doc` no son compatibles.
-- La conversión depende de Microsoft Word y de la automatización de Office disponible en el equipo.
-- La selección de carpeta no busca documentos en subcarpetas.
+- Solo admite documentos `.docx`; no admite el formato antiguo `.doc`.
+- Requiere Microsoft Word instalado para realizar la conversión.
+- El procesamiento de carpetas no incluye subcarpetas.
+
+## Autor
+
+**Oscar Cárdenas**
+
+Ingeniero de Sistemas | Especialista en Desarrollo de Software
+
+- GitHub: https://github.com/OsCardenas7
+- LinkedIn: https://www.linkedin.com/in/oscar-cardenas-aroca-a9a82522b/
+
+---
+
+Proyecto personal desarrollado con fines prácticos y de aprendizaje en programación y automatización de tareas.
